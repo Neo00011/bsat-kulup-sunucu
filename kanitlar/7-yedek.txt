@@ -1,0 +1,4 @@
+total 4.0K
+-rw-rw-r-- 1 neo neo 455 Dec  9 07:48 kulup-2026-12-09.tar.gz
+srv/kulup/
+srv/kulup/index.html
